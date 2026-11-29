@@ -65,7 +65,7 @@ fn model(app: &App) -> Model {
 }
 
 fn update(app: &App, model: &mut Model) {
-    if app.mouse_buttons().just_pressed(MouseButton::Left) {
+    if app.mouse_buttons().pressed(MouseButton::Left) {
         model.angle += model.angle_speed;
     }
 }
@@ -76,9 +76,9 @@ fn view(app: &App, model: &Model) {
         draw.background().color(WHITE);
     }
 
-    if app.mouse_buttons().just_pressed(MouseButton::Left) {
+    if app.mouse_buttons().pressed(MouseButton::Left) {
         draw = draw
-            .x_y(app.mouse().x, app.mouse().x)
+            .x_y(app.mouse().x, app.mouse().y)
             .rotate(model.angle.to_radians());
         draw.line()
             .start(pt2(0.0, 0.0))
