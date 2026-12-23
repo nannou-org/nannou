@@ -368,6 +368,18 @@ where
     }
 
     /// The cuboid that encompass the two given cuboids.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// # use nannou_core as nannou;
+    /// use nannou::geom::{Cuboid, Range};
+    ///
+    /// let a = Cuboid::from_ranges(Range::new(0.0, 1.0), Range::new(0.0, 2.0), Range::new(0.0, 3.0));
+    /// let b = Cuboid::from_ranges(Range::new(4.0, 5.0), Range::new(5.0, 6.0), Range::new(6.0, 7.0));
+    /// let max = Cuboid::from_ranges(Range::new(0.0, 5.0), Range::new(0.0, 6.0), Range::new(0.0, 7.0));
+    /// assert_eq!(a.max(b), max);
+    /// ```
     pub fn max(self, other: Self) -> Self
     where
         S: Float,
@@ -375,7 +387,7 @@ where
         Cuboid {
             x: self.x.max(other.x),
             y: self.y.max(other.y),
-            z: self.z.max(other.y),
+            z: self.z.max(other.z),
         }
     }
 

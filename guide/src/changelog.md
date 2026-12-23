@@ -44,6 +44,8 @@ back to the origins.
 - Fixed wasm32 builds failing to compile because of a float default window
   resolution (Bevy 0.17's `WindowResolution` only converts from `(u32, u32)`).
 
+- Fixed `geom::Cuboid::max` using the `y` range of the other cuboid for `z`.
+
 ---
 
 # Version 0.20.0 (2026-06-20)
