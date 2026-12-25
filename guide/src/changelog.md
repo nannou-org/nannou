@@ -7,6 +7,7 @@ back to the origins.
 
 # Unreleased
 
+- Fixed broken links in the `app` and `nannou_audio` API documentation.
 - Added `RunMode::loop_once()` and `RunMode::loop_ntimes(n)`, with matching
   `.loop_once()` / `.loop_ntimes(n)` shortcuts on both the app `Builder` and the
   `SketchBuilder`. These run `update` and `view` a fixed number of times and then
