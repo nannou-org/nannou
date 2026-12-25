@@ -1,11 +1,6 @@
-//! Items related to the `App` type and the application context in general.
+//! Builders and user functions for nannou applications.
 //!
-//! See here for items relating to the event loop, device access, creating and managing windows,
-//! streams and more.
-//!
-//! - [**App**](./struct.App.html) - provides a context and API for windowing, devices, etc.
-//! - [**Proxy**](./struct.Proxy.html) - a handle to an **App** that may be used from a non-main
-//!   thread.
+//! - [`App`] - provides access to windows, input and drawing.
 //! - [`RunMode`] and [`UpdateModeExt`] - describe the behaviour of the application loop and how
 //!   often the `update`/`view` functions are called.
 use bevy::asset::UnapprovedPathMode;
